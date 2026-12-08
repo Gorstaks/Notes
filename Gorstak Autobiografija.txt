@@ -479,7 +479,7 @@ Azuriranje autobiografije 29.11.2026:
 
 Nisam se dosadjivao. Kupio sam football manager igre, vise njih, kako su izlazile, i igrao ih godinama. Htio sam skuziti kako taktike funkcioniraju. Kad sam u tome i uspio, i kad sam skuzio da je fluid counter
 najbolji kombo, za najbolju formu igraca, izasao je novi football manager koji vise nije bazirao mentalitet i fluidnost na formaciji. Ali, defensive formacija iz mojeg prijasnjeg rada se sad moze koristiti kao
-igra bez lopte, dok se control formacija moze koristiti kao igra sa loptom, sve zaokruzeno u cautios mentalitet i tick press more often kako je moje prijasnje saznanje bilo.
+igra bez lopte, dok se control formacija moze koristiti kao igra sa loptom, sve zaokruzeno u cautios mentalitet i trigger press more often kako je moje prijasnje saznanje bilo.
 
 Takodjer, prije izlaska RTX kartica sam napisao vodic za kupnju grafickih kartica i objasnio da FLOPS je ono sto daje fps, a PS je ono zbog cega fps ne pada na visim rezolucijama. Ne znam kako, no moje objasnjenje
 je ocito doslo do nekog u nvidiji tko je mogao nesto uciniti po tom pitanju, pa je nastala RTX serija, FLOPS-i su otisli u nebo, a bogami je i cijena skocila.
